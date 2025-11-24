@@ -1,0 +1,261 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#nav{
+    height: 90px;
+    width: 100%;
+    position: fixed;
+}
+.nav-bar{
+    height: 90px;
+    background-color:#000000;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    
+}
+.nav-links{
+    margin-left: auto;
+}
+.navbar-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    position: relative;
+    font-size: medium;
+   
+}
+.logo{
+    color: #fca311;
+    font-weight: bolder;
+    font-size: 40px;
+    letter-spacing: 0.75px;
+}
+.navbar-links a{
+    color: #ffffff;
+    font-size: 25px;
+    letter-spacing: 0.75px;
+    padding: 8px 12px;
+    font-size: larger;
+     text-decoration: none;
+   
+}
+.navbar-links li{
+    font-size: 20px;
+    font-weight: bolder;
+}
+.navbar-links a:hover{
+    color: #fca311;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    background-color: #000000;
+    color: white;
+    padding-left: 120px ;
+    
+}
+.left{
+    padding: 20px;
+}
+.right{
+   padding-right: 120PX;
+    margin-left: auto;
+    margin-right: 140px;
+   
+}
+.photo img{
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #E5E5E5;
+}
+.intro,.name,.role,.desc,.hireme,.projects{
+    padding: 10px;
+}
+.intro{
+    font-size:25px;
+    margin-bottom: 10px;
+    color: #E5E5E5;
+    
+}
+.role{
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.9);
+}
+.name{
+    font-size:60px;
+    color: #fca311;
+    margin-bottom: 18px;
+}
+.desc{
+    font-size:20px;
+    color:#E5E5E5;
+    margin-bottom: 28px;
+}
+.hireme{
+    margin-left:8px;
+    font-weight:bold;
+    color:black; 
+    background-color:#fca311;
+    padding: 14px 28px;
+    border-radius: 12px;
+}
+.projects{
+    background: transparent;
+    margin-left:8px;
+    font-weight:bold; 
+    border: 2px solid #fca311;
+    color: #fca311;
+    padding: 14px 28px;
+    border-radius: 12px;
+}
+.photo{
+      background-color: #14213d;
+      border-radius: 50%;
+}
+#About{
+    border: 2px solid black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #14213d;
+}
+.Aboutleft{
+   
+    margin-top: 210px;
+    margin-left: 80px;
+}
+.Aboutleft img{
+    border-radius:50%;
+    box-shadow: 0 0 10px black;
+}
+.Aboutright{
+    max-width: 700px;
+    margin-top: 160px;
+    padding-left: 70px;
+}
+.Aboutright h1{
+    padding-top: 10px;
+    color: #fca311;
+    font-size: 60px;
+}
+.Aboutright p{
+    font-size: 25px;
+    color: #E5E5E5;
+}
+.Aboutright ul{
+    padding-left: 18px;
+    font-size: 25px;
+    color: #E5E5E5;
+}
+#Skills{
+    height: 100vh;
+    background-color: #000000; 
+}
+.skillSection{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top: 30px;
+}
+#Skills h1{
+    padding-top: 140px;
+    font-size: 60px;
+    text-align: center;
+    color: #fca311;
+}
+.programlanguage{
+    border: 2px solid #fca311;
+    height: 300px;
+    width: 300px;
+    background-color: #14213d;
+}
+.WebTechnologies{
+    border: 2px solid #fca311;
+    height: 300px;
+    width: 300px;
+    background-color: #14213d;
+}
+.coreconcept{
+    border: 2px solid #fca311;
+    height: 300px;
+    width: 300px;
+    background-color: #14213d;
+}
+.toolsandVersionControl{
+    border: 2px solid #fca311;
+    height: 300px;
+    width: 300px;
+    background-color: #14213d;
+}
+.programlanguage{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.programlanguage h2{
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+    color: #fca311;
+}
+.programlanguage h3{
+    padding: 20px;
+    font-size: 25px;color: #E5E5E5;
+} 
+.WebTechnologies{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.WebTechnologies h2{
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+    color: #fca311;
+}
+.WebTechnologies h3{
+   padding: 15px;
+    font-size: 25px;color: #E5E5E5;
+}
+.coreconcept{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.coreconcept h2{
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+    color: #fca311;
+}
+.coreconcept h3{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    font-size: 25px;color: #E5E5E5;
+}
+.toolsandVersionControl{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.toolsandVersionControl h2{
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+    color: #fca311;
+}
+.toolsandVersionControl h3{
+    padding: 10px;
+    font-size: 25px;color: #E5E5E5;
+}
+
